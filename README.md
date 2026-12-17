@@ -1,7 +1,7 @@
 <h1 align="left">Hi, I'm Lâm Trung Hiếu 👋</h1>
 
 <p align="left">
-Solution &amp; Implementation at SMARTLOG in Ho Chi Minh City, rolling out warehouse management systems for clients and growing toward project management.
+Implementation Consultant at SMARTLOG in Ho Chi Minh City, rolling out warehouse management systems for clients and growing toward project management.
 Before that I was a developer on e-contract and banking e-form systems. My thesis routes people around flooded streets in real time (graded 10/10).
 </p>
 
@@ -18,12 +18,12 @@ Before that I was a developer on e-contract and banking e-form systems. My thesi
 
 | When | Where | What I do |
 |---|---|---|
-| 11/2026 – now | **SMARTLOG** · Solution &amp; Implementation | Implementing a warehouse management system (cold, frozen and ambient storage, 3D warehouse view) for **Gogo Ent** and **Igarashi** · Next.js, Three.js |
-| 07/2025 – 06/2026 | **UNIT Corp** · Developer | **Econtract-Internal** (Fullstack) — reworked the role-based signing flow, UI updates, bug fixes<br/>**Eximbank form management system** (Frontend) — e-forms, buttons and UI components |
+| 11/2026 – now | **SMARTLOG** · Implementation Consultant | Implementing a warehouse management system (cold, frozen and ambient storage, 3D warehouse view) for **Gogo Ent** and **Igarashi** · Next.js, Three.js |
+| 06/2025 – 05/2026 | **UNIT Corp** · Software Developer | **Econtract-Internal** (Fullstack) — reworked the role-based signing flow, UI updates, bug fixes<br/>**Eximbank form management system** (Frontend) — e-forms, buttons and UI components |
 
 ### 🎓 Education
 
-**Industrial University of Ho Chi Minh City (IUH)** — Engineer's degree in Software Engineering (2021 – 2025) · thesis graded 10/10
+**Industrial University of Ho Chi Minh City (IUH)** — Engineer's degree in Software Engineering (2020 – 2025) · thesis graded 10/10
 
 ### 📄 Research
 
