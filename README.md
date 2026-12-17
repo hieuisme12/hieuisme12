@@ -18,8 +18,8 @@ Before that I was a developer on e-contract and banking e-form systems. My thesi
 
 | When | Where | What I do |
 |---|---|---|
-| 11/2026 – now | **SMARTLOG** · Implementation Consultant | Implementing a warehouse management system (cold, frozen and ambient storage, 3D warehouse view) for **Gogo Ent** and **Igarashi** · Next.js, Three.js |
-| 06/2025 – 05/2026 | **UNIT Corp** · Software Developer | **Econtract-Internal** (Fullstack) — reworked the role-based signing flow, UI updates, bug fixes<br/>**Eximbank form management system** (Frontend) — e-forms, buttons and UI components |
+| 11/2026 – now | **SMARTLOG** · Implementation Consultant | Solution &amp; Implementation team, deploying the SMARTLOG WMS for cold, frozen and ambient storage, with a 3D warehouse visualization model (Next.js, Three.js)<br/>**Gogo Ent** — end-to-end WMS implementation: core warehouse workflows, UAT support, automated UAT test cases<br/>**Igarashi** — WMS deployment tailored to client-specific logistics and inventory requirements |
+| 06/2025 – 05/2026 | **UNIT Corp** · Software Developer | **Econtract-Internal** (Fullstack) — redesigned the role-based digital signing workflow, modernized the UI, improved stability of contract-processing modules · Java, Spring Boot, React, PostgreSQL<br/>**Eximbank Form Management System** (Frontend) — interactive e-forms and reusable UI components for banking form workflows · React, TypeScript |
 
 ### 🎓 Education
 
