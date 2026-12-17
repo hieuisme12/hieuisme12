@@ -1,12 +1,14 @@
 <h1 align="left">Hi, I'm Lâm Trung Hiếu 👋</h1>
 
 <p align="left">
-Software Engineer in Ho Chi Minh City. I build web apps end to end — React on the front, Spring Boot and PostgreSQL behind it —
-and I like problems with a map in them: my thesis routes people around flooded streets in real time.
+Solution &amp; Implementation at SMARTLOG in Ho Chi Minh City, rolling out warehouse management systems for clients and growing toward project management.
+Before that I was a developer on e-contract and banking e-form systems. My thesis routes people around flooded streets in real time (graded 10/10).
 </p>
 
 <p align="left">
   <a href="https://hieuisme12.github.io"><img src="https://img.shields.io/badge/Portfolio-hieuisme12.github.io-2B7DB8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/hieu-lam-trung-074333396/"><img src="https://img.shields.io/badge/LinkedIn-Lâm%20Trung%20Hiếu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:hoahaise@gmail.com"><img src="https://img.shields.io/badge/Email-hoahaise%40gmail.com-13293D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://ssrc.fit.iuh.edu.vn/conf/article/view/276"><img src="https://img.shields.io/badge/Paper-FIT%20IUH%202026-F08A24?style=for-the-badge&logo=bookstack&logoColor=white" alt="Paper"/></a>
 </p>
 
@@ -16,12 +18,12 @@ and I like problems with a map in them: my thesis routes people around flooded s
 
 | When | Where | What I do |
 |---|---|---|
-| 11/2026 – now | **SMARTLOG** | SID — building and delivering logistics software solutions |
-| 07/2025 – 06/2026 | **UNIT Corp** | **Econtract-Internal** — internal e-contract platform<br/>**Eximbank eForm Management System** — digital form management for a commercial bank |
+| 11/2026 – now | **SMARTLOG** · Solution &amp; Implementation | Implementing a warehouse management system (cold, frozen and ambient storage, 3D warehouse view) for **Gogo Ent** and **Igarashi** · Next.js, Three.js |
+| 07/2025 – 06/2026 | **UNIT Corp** · Developer | **Econtract-Internal** (Fullstack) — reworked the role-based signing flow, UI updates, bug fixes<br/>**Eximbank form management system** (Frontend) — e-forms, buttons and UI components |
 
 ### 🎓 Education
 
-**Industrial University of Ho Chi Minh City (IUH)** — Engineer's degree in Software Engineering (2021 – 2025)
+**Industrial University of Ho Chi Minh City (IUH)** — Engineer's degree in Software Engineering (2021 – 2025) · thesis graded 10/10
 
 ### 📄 Research
 
@@ -39,18 +41,19 @@ and I like problems with a map in them: my thesis routes people around flooded s
 
 | Project | Description | Stack |
 |---|---|---|
-| [**FloodSight / FloodWatch**](https://github.com/hieuisme12/KLTN-007-FloodWatch-FE) | Graduation thesis: real-time flood map of HCMC, community reports, safe-route finder, emergency alerts, Expo mobile app. [Live demo](https://kltn-007-flood-watch-fe.vercel.app) | React, Vite, Mapbox, Expo, i18n |
+| [**FloodSight / FloodWatch**](https://hieuisme12.github.io/floodsight.html) | Graduation thesis, team of 2 (frontend, backend, code review), graded 10/10: real-time flood map of HCMC, community reports, safe-route finder, emergency alerts, Expo mobile app. [Live demo](https://kltn-007-flood-watch-fe.vercel.app) | React, Vite, Mapbox, Expo, i18n |
 | [**FloodWatch Admin**](https://github.com/hieuisme12/KLTN-007-FloodWatch-Admin-FE) | Moderation and admin portal: review reports, manage users, statistics. [Live demo](https://kltn-007-flood-watch-admin-fe.vercel.app) | React, Tailwind, Recharts |
-| [**PhòngKhám+**](https://phongkham-jytt.onrender.com) | Clinic & pharmacy management: patient records, ICD-10 diagnoses, e-prescriptions with allergy and drug-interaction warnings, batch inventory (FEFO), POS and revenue reports. [Live site](https://phongkham-jytt.onrender.com) · source private | NestJS, React, TypeScript, PostgreSQL |
+| **PhòngKhám+** | Clinic & pharmacy management in daily use at Tâm Phúc Clinic (Bạc Liêu, now Cà Mau province): patient records, ICD-10 diagnoses, e-prescriptions with allergy and drug-interaction warnings, batch inventory (FEFO), POS and revenue reports. Internal system · source private | NestJS, React, TypeScript, PostgreSQL |
 | [**Clinic Management Web**](https://github.com/hieuisme12/medical-clinic-management-frontend) | Role-based clinic frontend for doctors and administrators | React 19, Ant Design |
 | [**ShopAdam**](https://github.com/hieuisme12/ShopAdam) | E-commerce storefront and admin with VNPay checkout | React, Redux Toolkit, MUI |
+| [**FoodD**](https://github.com/hieuisme12/BaiTapLonReact) | Personal project: food ordering mobile app with its own backend | React Native, Expo, Express, MongoDB |
 
 ---
 
 ### 🛠 Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,js,ts,vite,tailwind,redux,materialui,html,css&perline=9" alt="Frontend"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,threejs,js,ts,vite,tailwind,redux,materialui,html,css&perline=11" alt="Frontend"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=java,spring,nodejs,postgres,mysql,docker,git,github,vercel&perline=9" alt="Backend and tools"/>
 </p>
